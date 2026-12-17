@@ -14,7 +14,7 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 
 ## Work
 
-- **[Vollie](https://github.com/hoeio/vollie)** (Android, [Google Play](https://play.google.com/store/apps/details?id=com.insaneutils.vollie)): the runtime above, built during Army service. Its second campaign met the 25 tok/s goal on OLMoE-1B-7B (27.21 vs 23.68 for stock, same conditions) and not on Granite (23.21). A third campaign is open: 12 tok/s on each of three dense 7B-class chat models, which run at 4.7 to 6.2 tok/s on stock llama.cpp.
+- **[Vollie](https://github.com/hoeio/vollie)** (Android, [Google Play](https://play.google.com/store/apps/details?id=com.insaneutils.vollie)): the runtime above, built during Army service. Its second campaign met the 25 tok/s goal on OLMoE-1B-7B (27.21 vs 23.68 for stock, same conditions) and not on Granite (23.21). A third campaign is open: 12 tok/s on each of three dense 7B-class chat models, now at 5.2 to 6.1 tok/s against 4.5 to 5.6 for stock in the same session.
 - **[Ollie](https://apps.apple.com/kr/app/ollie-private-ai-talk/id6740768187):** on-device chatbot shipped at Peekaboolabs, where I owned all AI and MLOps on a 4-person team. Product Hunt Product of the Week #3. Its SDK is open source ([Lora-SDK](https://pub.dev/packages/lora_sdk)).
 - **[Compression](https://github.com/hoeio/test-ondevice):** EXAONE 3.5 2.4B came out 35% smaller than its public Q8_0 at +2.4% English perplexity (best of ten variants; the report lists all).
 - **[ChatFLY](https://github.com/hoeio/ChatFLY), [NeuralPet](https://github.com/hoeio/neuralpet):** fly mushroom-body simulations, controls and null results kept.
@@ -99,7 +99,7 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 - Wrote up what did not help next to what did: draft-model speculation (0.48–0.76× the plain rate on the phone), n-gram, EAGLE-3 and MTP drafting, early exit (+2.5% perplexity for the cheapest layer), and several cache and kernel ideas.
 - Reading the numbers, campaign 1: median of 10 runs on one phone and one model file (Granite-4.0-H-Tiny), +1.91% perplexity (budget +2%, hard limit +20% over F16). Stock 9.4 is from Nov 4 and Vollie 20.51 from Nov 8; the bit-identical runtime alone reads 12.0. On Nov 14 the same app and test printed 11.46 because the phone's page cache was smaller that day. [Check it without a phone](https://github.com/hoeio/vollie/blob/main/tools/reproduce.sh).
 - Reading the numbers, campaign 2 (closed Nov 21): goal 25 tok/s on stock weights within a +5% budget. OLMoE-1B-7B: median 27.21 tok/s (1 of 10 runs below 25.0), +3.2% perplexity (host), against 23.68 for stock llama.cpp in the same session, which was higher than I had predicted. Granite-4.0-H-Tiny: 23.21, not met. Power saving off, one phone, and the run began warm, a deviation the report states.
-- Campaign 3 (open since Nov 21): goal 12 tok/s on each of three dense 7B-class chat models from different families, all three must pass. Stock llama.cpp measured 6.24, 4.67 and 4.75 tok/s on Dec 3. The campaign's own estimates say no lever priced so far reaches it, and the goal stays as set.
+- Campaign 3 (open since Nov 21): goal 12 tok/s on each of three dense 7B-class chat models from different families (Yi-1.5-6B, Llama-2-7B, DeepSeek-LLM-7B), all three must pass. A bit-identical Q4_0 dot product measured 6.13 / 5.19 / 5.35 tok/s against 5.57 / 4.47 / 4.70 for stock in the same session (R80, Dec 5), and is on by default. One token at a time is limited by reading the weights, so 12 needs each token to read 59 to 69% of today's bytes. The latest phone probe (R83, Dec 16) voided its CPU + GPU column-read cells on a GPU kernel defect and passed its timing cells. The campaign's own estimates say no stack priced so far reaches 12 on all three, and the goal stays as set. [Status](https://github.com/hoeio/vollie/blob/main/campaigns/03-dense15-5pct/STATUS.md).
 - The [Android app on Google Play](https://play.google.com/store/apps/details?id=com.insaneutils.vollie) offers both runtimes, C1 (campaign 1) and C2 (campaign 2), so anyone can try either on their own phone and send back a report.
 
 ---
@@ -117,7 +117,7 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 
 ### Fly mushroom-body research
 
-- **[ChatFLY](https://github.com/hoeio/ChatFLY):** eight simulated flies hold a 300-turn Toki Pona conversation, with replies exactly right 99.7% of the time on new test seeds (synthetic wiring, rate model; controls and failed gates are in the repo). Phase 9, in progress, moves to real Toki Pona sentences from Tatoeba.
+- **[ChatFLY](https://github.com/hoeio/ChatFLY):** eight simulated flies hold a 300-turn Toki Pona conversation, with replies exactly right 99.7% of the time on new test seeds (synthetic wiring, rate model; controls and failed gates are in the repo). On real Tatoeba sentences (Phase 9) it scores 1.000 on test seeds, but two no-KC controls stayed above 0.5, so those gates are not passed. Phase 10, in progress, tests how much the fly remembers: a sparser Kenyon-cell code doubled it to ~600 facts and passed its gate; eight memory flies behind a router fly hold ~1,200 facts at 0.999, a gate missed by two questions on one seed.
 - **[NeuralPet](https://github.com/hoeio/neuralpet):** pre-registered plans and 20+ seeds; real fly wiring did not beat a degree-preserving shuffle ([report](https://github.com/hoeio/neuralpet/blob/main/reports/FINAL.md)).
 - Both were built with AI coding assistance; see each repo's `CLAUDE.md`.
 
@@ -133,7 +133,7 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 
 ### Open source
 
-- [llama.cpp #31378](https://github.com/ggml-org/llama.cpp/pull/31378): a Metal kernel for `GET_ROWS_BACK`, with F16 gradients, tested on an M4 Pro with `test-backend-ops` (all cases pass). After a rewrite with simdgroups, it beats the CPU from 2,048 tokens up (10.2 vs 24.2 ms at 32,768, down from 105 ms) and is still slower at 512 tokens and below, where filling the output with zeros dominates. Waiting for maintainer review.
+- [llama.cpp #31378](https://github.com/ggml-org/llama.cpp/pull/31378): a Metal kernel for `GET_ROWS_BACK`, with F16 gradients, tested on an M4 Pro with `test-backend-ops` (all cases pass). Rewritten on Dec 17 as a stable counting sort of the gradient rows, so each output element is written once in the CPU's add order and the results match the CPU exactly. It beats the CPU from 2,048 tokens up (5.28 vs 30.0 ms at 32,768, down from 105 ms in the first version) and is about even at 512 and below, where writing the 524 MB output dominates. Waiting for maintainer review.
 
 </details>
 

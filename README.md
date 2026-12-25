@@ -12,7 +12,7 @@
 <p align="center">
 <a href="mailto:woobin3069@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" alt="Email me" width="150"></picture></a>
 <a href="https://www.linkedin.com/in/bwbai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" width="130"></picture></a>
-<a href="https://play.google.com/store/apps/details?id=com.insaneutils.vollie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-play-dark.svg"><img src="assets/btn-play-light.svg" alt="Try Vollie" width="140"></picture></a>
+<a href="https://play.google.com/store/apps/details?id=com.insaneutils.vollie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-try-dark.svg"><img src="assets/btn-try-light.svg" alt="Try Vollie" width="140"></picture></a>
 <a href="https://github.com/hoeio/hoeio/raw/main/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg"><img src="assets/btn-resume-light.svg" alt="Download résumé" width="190"></picture></a>
 </p>
 

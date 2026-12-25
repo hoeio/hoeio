@@ -1,30 +1,44 @@
-# Woobeen Back
+<picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
+<source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+<img src="assets/hero-light.svg" alt="Woobeen Back. I make LLMs better on devices: 20.5 tokens per second against 9.4 for stock llama.cpp, 2.2 times faster (Granite-4.0-H-Tiny, 2021 phone, warm-phone median, stock measured on a different day; a later day gave 11.5)." width="100%">
+</picture>
 
-### On-device / Edge AI engineer. I ship LLMs on phones and make them faster.
+<p align="center">
+<b>On-device / Edge AI engineer.</b> LLM inference, C++, Android. Remote roles from <b>February 2027</b>.
+</p>
 
-**Remote roles from February 2027** · [Email me](mailto:woobin3069@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bwbai)
+<p align="center">
+<a href="mailto:woobin3069@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" alt="Email me" width="150"></picture></a>
+<a href="https://www.linkedin.com/in/bwbai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" width="130"></picture></a>
+<a href="https://github.com/hoeio/vollie/blob/main/docs/campaign-1.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-gh-dark.svg"><img src="assets/btn-gh-light.svg" alt="See the speed logs" width="180"></picture></a>
+</p>
 
-<img src="assets/speed.svg" alt="15% faster than stock llama.cpp on one model (OLMoE-1B-7B), 2021 phone: 27.2 vs 23.7 tokens per second." width="360">
+<h3 align="center">Projects</h3>
 
-<sub>Tokens/s, OLMoE-1B-7B, same phone and model file, +3.2% perplexity (measured on a laptop) · [logs](https://github.com/hoeio/vollie#results-at-a-glance)</sub>
+<p align="center">
+<a href="https://play.google.com/store/apps/details?id=com.insaneutils.vollie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vollie-dark.svg"><img src="assets/vollie-light.svg" alt="Vollie: llama.cpp kernel patches and an Android app" width="410"></picture></a>
+<a href="https://github.com/hoeio/RAGME"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ragme-dark.svg"><img src="assets/ragme-light.svg" alt="RAGME: offline document assistant for macOS" width="410"></picture></a>
+<a href="https://github.com/hoeio/test-ondevice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/compress-dark.svg"><img src="assets/compress-light.svg" alt="Compression experiment on EXAONE 3.5 2.4B" width="410"></picture></a>
+<a href="https://github.com/hoeio/ChatFLY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chatfly-dark.svg"><img src="assets/chatfly-light.svg" alt="ChatFLY: a chatbot built from a simulated fruit-fly brain" width="410"></picture></a>
+</p>
 
-- **AI Lead, Peekaboolabs:** led the AI for [Ollie](https://apps.apple.com/kr/app/ollie-private-ai-talk/id6740768187), a private chat app that runs on the phone
-- **Lead AI Engineer, Eighty 8 Nine (UK):** launched [Noodle4](https://web.archive.org/web/20240430172023/https://www.noodle4.com/) with 3 frontend/backend engineers
-- **Open source:** [llama.cpp GPU kernel PR](https://github.com/ggml-org/llama.cpp/pull/31378) (open, awaiting review)
-- **Try it:** [Vollie, my speed app](https://play.google.com/store/apps/details?id=com.insaneutils.vollie)
+<p align="center">
+On my own projects I set the goals, run the tests and make the decisions. AI agents write much of the code.
+</p>
 
-I set the goals, run the phone tests and make the decisions. AI agents write much of the code.
+<h3 align="center">Experience</h3>
+
+<picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/career-phone-dark.svg">
+<source media="(max-width: 600px)" srcset="assets/career-phone-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
+<img src="assets/career-light.svg" alt="Aug 2025 to Feb 2027: Mandatory military service, Korea. Built automation tools used by 30+ personnel. Built Vollie. Dec 2024 to Jul 2025: AI Lead, Peekaboolabs, Seoul. All AI, MLOps and model compression for on-device products. Aug to Dec 2024: Freelance AI Engineer. Computer vision, on-device personalization, a screen agent. Feb 2023 to Aug 2024: Lead AI Engineer, Eighty 8 Nine, UK, remote. Launched an AI product with 3 frontend/backend engineers: visual Q&A, LLMs, AWS. Jul 2020 to Nov 2021: Volunteer, Latitude (AI Dungeon), US, remote. Model-compression experiments, while in high school." width="100%">
+</picture>
 
 <details>
-<summary><b>Experience, education and skills</b></summary>
-
-| When | Role | What I did |
-|---|---|---|
-| Aug 2025 – Feb 2027 | Mandatory military service, Korea | Built automation tools used by 30+ personnel; built Vollie |
-| Dec 2024 – Jul 2025 | **AI Lead**, Peekaboolabs (Seoul) | All AI, MLOps and compression for on-device products: Ollie and its [open-source SDK](https://pub.dev/packages/lora_sdk) |
-| Aug – Dec 2024 | Freelance AI Engineer | Computer vision, on-device personalization, screen agent |
-| Feb 2023 – Aug 2024 | **Lead AI Engineer**, Eighty 8 Nine (UK, remote) | Launched [Noodle4](https://web.archive.org/web/20240430172023/https://www.noodle4.com/) with 3 frontend/backend engineers; visual Q&A, LLMs, AWS deployment |
-| Jul 2020 – Nov 2021 | Volunteer, Latitude / AI Dungeon (US, remote) | Model-compression experiments, while in high school |
+<summary><b>Education and skills</b></summary>
 
 **Education:** Kyung Hee University, Industrial and Management Systems Engineering (2023–, on leave for military service) · Korea Digital Media High School, Hacking Defense
 
@@ -37,12 +51,10 @@ I set the goals, run the phone tests and make the decisions. AI agents write muc
 <details>
 <summary><b>Projects and evidence</b></summary>
 
-- **[Vollie](https://github.com/hoeio/vollie):** C/C++ kernel patches to llama.cpp, with targets set before each test. 27.21 vs 23.68 tokens/s on OLMoE-1B-7B (target: 25; separate sessions, same day; 1 of 10 runs below target). It missed the target on Granite, a second model. The next goal, 12 tokens/s on three dense 7B models, is not met (best 7.55 / 6.44 / 6.53).
-- **[llama.cpp PR](https://github.com/ggml-org/llama.cpp/pull/31378)** (open, not merged): Apple GPU kernel that matches CPU results exactly; 5.28 vs 30.0 ms on the CPU at 32,768 tokens, about even at 512 and below.
-- **[Lora-SDK](https://pub.dev/packages/lora_sdk):** the on-device LLM SDK behind Ollie, [Product Hunt #3 of the day](https://www.producthunt.com/products/lora-2/awards).
+- **[Vollie](https://github.com/hoeio/vollie):** C/C++ kernel patches to llama.cpp, with targets set before each test. Campaign 1: 20.51 vs 9.4 tokens/s on Granite (stock measured on a different day; 11.46 on a later day). Campaign 2: 27.21 vs 23.68 tokens/s on OLMoE-1B-7B (target: 25; separate sessions, same day; 1 of 10 runs below target); it missed that target on Granite. The next goal, 12 tokens/s on three dense 7B models, is not met (best 7.55 / 6.44 / 6.53).
 - **[RAGME](https://github.com/hoeio/RAGME):** offline document assistant for macOS with cited answers ([tested on a made-up corpus, judged by AI](https://github.com/hoeio/RAGME/blob/main/eval/RESULTS.md)).
 - **[Compression](https://github.com/hoeio/test-ondevice):** EXAONE 3.5 2.4B, 35% smaller than the public 8-bit (Q8_0) file, with 2.4% higher English perplexity (one of ten variants, all reported).
-- **Research side projects:** [ChatFLY](https://github.com/hoeio/ChatFLY) and [NeuralPet](https://github.com/hoeio/neuralpet), fly-brain simulations, with negative results reported.
+- **[ChatFLY](https://github.com/hoeio/ChatFLY)** and **[NeuralPet](https://github.com/hoeio/neuralpet):** fly-brain simulations, with negative results reported.
 
 </details>
 

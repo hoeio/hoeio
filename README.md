@@ -64,13 +64,16 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 - Won an Army Ideathon award (2026); completed the KAIST SW Education Center AI-SW course for military personnel (2026).
 
 ### AI Lead, Peekaboolabs
-*Dec 2024 – Jul 2025 · Seoul, on-site · 4-person seed-stage startup, accepted to Smilegate's Orange Planet (Apr 2025); a ₩500M seed round was announced in Nov 2025, after my departure*
+*Dec 2024 – Jul 2025 · Seoul, on-site · 4-person seed-stage startup, accepted to Smilegate's Orange Planet (Apr 2025, [Wowtale](https://wowtale.net/2025/04/25/240348/)); a ₩500M seed round was announced in Nov 2025, after my departure*
 
-- Owned every AI model, all MLOps and model compression for the company's on-device products. Hired as the first team member after a freelance project with the founder.
-- Converted open models to GGUF/GGML or TFLite and tested them on real phones (EXAONE 3.5, Gemma 3, Llama 3.2, Mistral 7B and others), and compressed the originals with several techniques.
-- Used usage data from a live app to see that demand was strongest among users on modest phones without NPU support, so I targeted models under 2–3 GB.
+- Owned every AI model, all MLOps and model compression for the company's on-device products. Hired as the first team member after a freelance project with the founder ([company history, Korean](https://web.archive.org/web/20261031150434/https://career.peekaboolabs.ai/history)).
+- Shipped **[Ollie](https://web.archive.org/web/20261101090324/https://apps.apple.com/kr/app/ollie-private-ai-talk/id6740768187)**, an on-device AI chatbot.
+- Open-sourced **[Lora-SDK](https://web.archive.org/web/20261101090612/https://pub.dev/packages/lora_sdk)**, the on-device LLM SDK behind Ollie, as a Flutter package. Its launch was [Product Hunt #3 of the day](https://www.producthunt.com/products/lora-2/awards) (Feb 17, 2025).
+- Built **[Carve](https://web.archive.org/web/20250622214924/https://carve.peekaboolabs.ai/)** (site as of Jun 2025), an on-device AI optimization platform: 100+ waitlist, "BBB" technology rating from KIBO (Korea Technology Finance Corporation).
+- Converted open models to GGUF/GGML or TFLite and tested them on real phones (EXAONE 3.5, Gemma 3, Llama 3.2, Mistral 7B and others), and compressed the originals with several techniques ([measured results](https://github.com/hoeio/test-ondevice)).
+- Used usage data from the live app to see that demand was strongest among users on modest phones without NPU support, so I targeted models under 2–3 GB. Ollie came out of that.
 - Ran models on-device across every project: ONNX Runtime, then GGUF with llama.cpp after moving to Flutter, plus Core ML on iOS and LiteRT on Android. Worked on Core ML and NPU (Snapdragon, Exynos) optimization.
-- Worked with Intel and LG on on-device AI projects. Part of the Korea University Startup Station and Seoul Startup Hub × 500 Global program cohorts.
+- Worked with Intel and LG on on-device AI projects. Part of the Korea University Startup Station and Seoul Startup Hub × 500 Global expansion program cohorts ([Platum, Korean](https://platum.kr/archives/262349)).
 
 ### Freelance AI Engineer
 *Aug – Dec 2024 · remote*
@@ -82,9 +85,9 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 ### Lead AI Engineer (later Technical Adviser), Eighty 8 Nine
 *Feb 2023 – Aug 2024 · remote, UK · full-time alongside university studies*
 
-- Launched an AI service that matches brands with influencers and reviews submitted video ads.
+- Launched **[Noodle4](https://web.archive.org/web/20240430172023/https://www.noodle4.com/)** (site as of Apr 2024), an AI service that matches brands with influencers and reviews submitted video ads.
 - Owned VQA and LLM development and MLOps deployment, working with 3 frontend/backend engineers. Researched newer Llama-based VQA approaches and put them into production.
-- Built the content-review system with ViLT, LLaVA and qllama, added a basic defense against influencers gaming the review, and deployed on AWS.
+- Built Noodle4's content-review system with ViLT, LLaVA and qllama, added a basic defense against influencers gaming the review, and deployed on AWS.
 
 ### Volunteer contributor, Latitude (AI Dungeon)
 *Jul 2020 – Nov 2021 · remote, US · while in high school*

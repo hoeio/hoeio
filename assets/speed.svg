@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 184" width="360" height="184" role="img" aria-labelledby="t d">
+<title id="t">15% faster than stock llama.cpp on one model</title>
+<desc id="d">OLMoE-1B-7B on a 2021 phone: stock llama.cpp 23.7 tokens per second, my runtime 27.2, with 3.2% higher perplexity.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2328;font-size:15px}.n{font-size:76px;font-weight:800;letter-spacing:-3px;fill:#0969da}.h{font-size:19px;font-weight:700}.m{fill:#59636e}.v{font-size:20px;font-weight:800}.a{fill:#0969da}.g{fill:#afb8c1}.w{fill:#fff;font-weight:700}@media (prefers-color-scheme:dark){text{fill:#f0f6fc}.n,.v.a{fill:#4493f8}.m{fill:#9198a1}.a{fill:#4493f8}.g{fill:#4d5560}text.w{fill:#0d1117}}</style>
+<text class="n" x="-3" y="66">15%</text>
+<text class="h" x="160" y="23">faster than stock</text><text class="h" x="160" y="46">llama.cpp</text><text class="m" x="160" y="68">one model, 2021 phone</text>
+<rect class="g" x="0" y="90" width="265" height="40" rx="6"/><text x="12" y="115">Stock llama.cpp</text><text class="v" x="275" y="117">23.7</text>
+<rect class="a" x="0" y="140" width="304.5" height="40" rx="6"/><text class="w" x="12" y="165">With my runtime</text><text class="v a" x="314.5" y="167">27.2</text>
+</svg>

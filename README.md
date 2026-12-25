@@ -1,26 +1,65 @@
 # Woobeen Back
 
-**I make LLMs run fast on small devices, and I check my own claims.**
+**On-device AI engineer. I make LLMs run fast on phones and laptops, and I check my own claims.**
 
-Open to remote roles in on-device / edge LLM inference, model compression, and mobile AI.
+**Looking for:** remote roles in on-device / edge LLM inference, model compression, or mobile AI<br>
+**Available:** February 2027 · Seoul, remote, UTC-aligned<br>
+**Contact:** [woobin3069@gmail.com](mailto:woobin3069@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bwbai)
 
-Seoul · remote, UTC-aligned · available Feb 2027 · [woobin3069@gmail.com](mailto:woobin3069@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bwbai)
+## At a glance
+
+- **Shipped on-device AI:** owned every model and all MLOps behind [Ollie](https://apps.apple.com/kr/app/ollie-private-ai-talk/id6740768187), a private chatbot that runs on the phone (Product Hunt Product of the Week #3).
+- **Made inference faster:** patched llama.cpp so a 7B mixture-of-experts model generates 27.2 tokens/s on a 2021 phone, against 23.7 for stock under the same conditions, at +3.2% perplexity (within a preset budget).
+- **Led a team:** 4 engineers, to the launch of an AI product at a UK company.
+- **Recognized:** 13 AI and data competition awards (2020–2023) and a poster at an ACM ICAIF 2024 workshop (second author).
+
+## Experience
+
+| When | Role | What I did |
+|---|---|---|
+| Aug 2025 – Feb 2027 | Mandatory military service, Korea | Built automation tools used by 30+ personnel; built Vollie |
+| Dec 2024 – Jul 2025 | **AI Lead**, Peekaboolabs (Seoul) | All AI, MLOps and compression for on-device products: Ollie and its [open-source SDK](https://pub.dev/packages/lora_sdk) |
+| Aug – Dec 2024 | Freelance AI Engineer | Computer vision, on-device personalization, screen agent |
+| Feb 2023 – Aug 2024 | **Lead AI Engineer**, Eighty 8 Nine (UK, remote) | Led 4 engineers to launch [Noodle4](https://web.archive.org/web/20240430172023/https://www.noodle4.com/); visual Q&A, LLMs, AWS deployment |
+| Jul 2020 – Nov 2021 | Volunteer, Latitude / AI Dungeon (US, remote) | Model-compression experiments, while in high school |
+
+**Education:** Kyung Hee University, Industrial and Management Systems Engineering (2023–, on leave for service) · Korea Digital Media High School, Hacking Defense
+
+## Selected work
+
+### [Vollie](https://github.com/hoeio/vollie): faster LLMs on an old phone · [Google Play](https://play.google.com/store/apps/details?id=com.insaneutils.vollie)
 
 <img src="assets/hero.svg" alt="20.51 tokens per second: a 7B model on a 2021 phone, against 9.4 for stock llama.cpp. Only the runtime changed." width="100%">
 
-<sub>Campaign 1: median of 10 runs, +1.91% perplexity inside a +2% budget set beforehand. Stock (Nov 4) and Vollie (Nov 8) were measured on different days, and phone state moves the number ([R57](https://github.com/hoeio/vollie/blob/main/campaigns/02-25toks-5pct/STATUS.md)).</sub>
+<sub>First campaign, on one model (Granite-4.0-H-Tiny). The two bars were measured on different days, and a later run read 11.46, so treat the ratio with care ([details](https://github.com/hoeio/vollie#honest-limits)). The 27.2 vs 23.7 result above is the like-for-like one (OLMoE-1B-7B).</sub>
 
-I patch llama.cpp for ARM phones. AI agents write much of the code; I set the rules, run every phone test, and decide what counts. [The rules and logs](https://github.com/hoeio/vollie/blob/main/RULES.md) show where I stopped them, and where my own number did not hold.
+C/C++ CPU-kernel work on llama.cpp, measured on a real device, with quality budgets fixed in advance. The harder next goal, 12 tokens/s on three dense 7B models, is not met: best so far is 7.55 / 6.44 / 6.53.
 
-## Work
+### [RAGME](https://github.com/hoeio/RAGME): private document assistant for macOS
 
-- **[Vollie](https://github.com/hoeio/vollie)** (Android, [Google Play](https://play.google.com/store/apps/details?id=com.insaneutils.vollie)): the runtime above, built during Army service. Campaign 2 met its 25 tok/s goal on OLMoE-1B-7B (27.21 vs 23.68 for stock, same conditions) and not on Granite (23.21). Campaign 3 is open: 12 tok/s on each of three dense 7B-class chat models, so far 5.2 to 6.1 tok/s against 4.5 to 5.6 for stock in the same session.
-- **[llama.cpp #31378](https://github.com/ggml-org/llama.cpp/pull/31378)** (open, not merged): a Metal kernel for `GET_ROWS_BACK`, with F16 gradients.
-- **[Ollie](https://apps.apple.com/kr/app/ollie-private-ai-talk/id6740768187):** on-device chatbot shipped at Peekaboolabs, where I owned all AI and MLOps on a 4-person team. Product Hunt Product of the Week #3. Its SDK is open source ([Lora-SDK](https://pub.dev/packages/lora_sdk)).
-- **[Compression](https://github.com/hoeio/test-ondevice):** EXAONE 3.5 2.4B came out 35% smaller than its public Q8_0 at +2.4% English perplexity (best of ten variants; the report lists all).
-- **[ChatFLY](https://github.com/hoeio/ChatFLY), [NeuralPet](https://github.com/hoeio/neuralpet):** fly mushroom-body simulations, controls and null results kept.
+Answers from your documents with citations, writes Word files and does file tasks, with network access blocked. Median first token 1.69 s on answered questions; 0.98+ faithfulness on a held-out set ([a made-up corpus, judged by AI](https://github.com/hoeio/RAGME/blob/main/eval/RESULTS.md)).
 
-<img src="assets/timeline.svg" alt="Career timeline: 2020 AI Dungeon volunteer; 2023 to 2024 Noodle4 lead at Eighty 8 Nine, UK; August to December 2024 freelance AI engineer; 2024 to 2025 Peekaboolabs AI Lead, Seoul; 2025 to 2027 Army service, building Vollie." width="100%">
+### [llama.cpp pull request](https://github.com/ggml-org/llama.cpp/pull/31378): Metal GPU kernel (open, awaiting review)
+
+A kernel for `GET_ROWS_BACK` that matches CPU results exactly and is about 6× faster than the CPU at the largest tested size (32,768 tokens).
+
+### [Model compression](https://github.com/hoeio/test-ondevice)
+
+EXAONE 3.5 2.4B at 35% smaller than its public Q8_0, for +2.4% English perplexity (best of ten variants; all are reported).
+
+## Skills
+
+**Inference:** llama.cpp (C/C++), GGML/GGUF, Metal, Android NDK, ONNX Runtime, LiteRT, Core ML<br>
+**Models:** quantization, distillation, pruning, LoRA fine-tuning, VQA, YOLO, Stable Diffusion<br>
+**Stack:** Python, JavaScript, Flutter, PyTorch, TensorFlow, AWS, GCP
+
+## How I work
+
+AI agents write much of my code. I set the rules, run every phone test, and decide what counts. Goals and pass marks are fixed before a run, and failures and withdrawn claims stay on the record ([rules](https://github.com/hoeio/vollie/blob/main/RULES.md)).
+
+---
+
+More detail for technical readers:
 
 <details>
 <summary><b>How I work with AI</b></summary>
@@ -34,7 +73,7 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 </details>
 
 <details>
-<summary><b>Experience</b></summary>
+<summary><b>Experience in detail</b></summary>
 
 ### Mandatory Military Service — Republic of Korea Army
 *Aug 2025 – Feb 2027*
@@ -101,7 +140,7 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 - Wrote up what did not help next to what did: draft-model speculation (0.48–0.76× the plain rate on the phone), n-gram, EAGLE-3 and MTP drafting, early exit (+2.5% perplexity for the cheapest layer), and several cache and kernel ideas.
 - Reading the numbers, campaign 1: median of 10 runs on one phone and one model file (Granite-4.0-H-Tiny), +1.91% perplexity (budget +2%, hard limit +20% over F16). Stock 9.4 is from Nov 4 and Vollie 20.51 from Nov 8; the bit-identical runtime alone reads 12.0. On Nov 14 the same app and test printed 11.46 because the phone's page cache was smaller that day. [Check it without a phone](https://github.com/hoeio/vollie/blob/main/tools/reproduce.sh).
 - Reading the numbers, campaign 2 (closed Nov 21): goal 25 tok/s on stock weights within a +5% budget. OLMoE-1B-7B: median 27.21 tok/s (1 of 10 runs below 25.0), +3.2% perplexity (host), against 23.68 for stock llama.cpp in the same session, which was higher than I had predicted. Granite-4.0-H-Tiny: 23.21, not met. Power saving off, one phone, and the run began warm, a deviation the report states.
-- Campaign 3 (open since Nov 21): goal 12 tok/s on each of Yi-1.5-6B, Llama-2-7B and DeepSeek-LLM-7B, all three must pass. The one change adopted so far, a bit-identical Q4_0 dot product, measured 6.13 / 5.19 / 5.35 tok/s against 5.57 / 4.47 / 4.70 for stock in the same session (R80, Dec 5). On Dec 22 the route that skips weight columns on the phone's GPU missed its pre-set cost line on the phone ([R84](https://github.com/hoeio/vollie/blob/main/campaigns/03-dense15-5pct/reports/R84-result.md)), and by the project's own estimate no priced option now reaches 12 on Llama-2 or DeepSeek. A CPU-only dot-product microbenchmark is next. The goal stays as set. [Status](https://github.com/hoeio/vollie/blob/main/campaigns/03-dense15-5pct/STATUS.md).
+- Campaign 3 (open since Nov 21): goal 12 tok/s on each of Yi-1.5-6B, Llama-2-7B and DeepSeek-LLM-7B within a +5% perplexity budget; all three must pass. Best measured decode is 7.55 / 6.44 / 6.53 tok/s with a faster bit-identical dot product (R86, Dec 24, medians of 6); stock llama.cpp read 6.24 / 4.67 / 4.75 on an earlier day (R73b, Dec 3), so the two are not a same-session comparison. Skipping weight columns stayed inside the quality budget on a laptop but missed its speed lines on the phone. The next step, R89, splits real decoding between CPU and GPU; its predicted 1.04–1.12× is still below the goal. By the project's own estimate no known combination of methods reaches 12 on all three. The goal stays as set. [Status](https://github.com/hoeio/vollie/blob/main/campaigns/03-dense15-5pct/STATUS.md).
 - The [Android app on Google Play](https://play.google.com/store/apps/details?id=com.insaneutils.vollie) offers both runtimes, C1 (campaign 1) and C2 (campaign 2), so anyone can try either on their own phone and send back a report.
 
 ---
@@ -127,6 +166,7 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 
 ### Other builds
 
+- **[RAGME](https://github.com/hoeio/RAGME):** llama.cpp with Gemma 4 E4B, bge-m3 and a reranker, all local. Moving or deleting a file waits for your click, and there is no send function. Held-out faithfulness 0.98–0.99 and median first token 1.69 s on answered questions (M4 Pro, 24 GB); a final answer often takes longer (median 36.7 s when it takes a second look).
 - **[Run My Town](https://github.com/hoeio/run-my-town):** a pixel-art village that runs itself: residents work, vote, gossip and go to court. Flutter and Flame, on Android, iOS and the web, works offline.
 - **[Nebulon](https://github.com/hoeio/nebulon):** a local world-building tool where the map, timeline and wiki follow one year slider. Optional Gemini co-writing; each world is one JSON file.
 - **[Clawd Companion](https://github.com/hoeio/clawd-code):** a 3D Clawd that sits next to Claude Code, watches the session and talks about it out loud. Unofficial fan project.
@@ -185,14 +225,7 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 </details>
 
 <details>
-<summary><b>Skills and press</b></summary>
-
-### Skills
-
-- **On-device & model work:** llama.cpp (C/C++ CPU-kernel patches), GGML/GGUF, KV-cache quantization, Android NDK, ONNX Runtime, LiteRT, Core ML, model compression (quantization, distillation, pruning), Metal compute kernels, LoRA fine-tuning, VQA, YOLO, Stable Diffusion
-- **Stack:** Python, JavaScript, Flutter, PyTorch, TensorFlow, GCP, AWS
-
----
+<summary><b>Press</b></summary>
 
 ### Press
 

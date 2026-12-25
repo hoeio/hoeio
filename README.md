@@ -12,7 +12,6 @@
 <p align="center">
 <a href="mailto:woobin3069@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" alt="Email me" width="150"></picture></a>
 <a href="https://www.linkedin.com/in/bwbai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" width="130"></picture></a>
-<a href="https://github.com/hoeio/vollie/blob/main/docs/campaign-1.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-gh-dark.svg"><img src="assets/btn-gh-light.svg" alt="See the speed logs" width="180"></picture></a>
 </p>
 
 <h3 align="center">Projects</h3>

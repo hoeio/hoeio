@@ -32,10 +32,10 @@ On my own projects I set the goals, run the tests and make the decisions. AI age
 <h3 align="center">Experience</h3>
 
 <picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/career-phone-dark.svg">
-<source media="(max-width: 600px)" srcset="assets/career-phone-light.svg">
-<source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-<img src="assets/career-light.svg" alt="Aug 2025 to Feb 2027: Mandatory military service, Korea. Built automation tools used by 30+ personnel. Built Vollie. Dec 2024 to Jul 2025: AI Lead, Peekaboolabs, Seoul. All AI, MLOps and model compression for on-device products. Aug to Dec 2024: Freelance AI Engineer. Computer vision, on-device personalization, a screen agent. Feb 2023 to Aug 2024: Lead AI Engineer, Eighty 8 Nine, UK, remote. Launched an AI product with 3 frontend/backend engineers: visual Q&A, LLMs, AWS. Jul 2020 to Nov 2021: Volunteer, Latitude (AI Dungeon), US, remote. Model-compression experiments, while in high school." width="100%">
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/timeline-phone-dark.svg">
+<source media="(max-width: 600px)" srcset="assets/timeline-phone-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+<img src="assets/timeline-light.svg" alt="Aug 2025 to Feb 2027: Mandatory military service, Korea. Built automation tools deployed across an artillery brigade. Built Vollie. Dec 2024 to Jul 2025: AI Lead, Peekaboolabs, Seoul. All AI, MLOps and model compression for on-device products. Aug to Dec 2024: Freelance AI Engineer. Computer vision, on-device personalization, a screen agent. Feb 2023 to Aug 2024: Lead AI Engineer, Eighty 8 Nine, UK, remote. Launched an AI product with 3 frontend/backend engineers: visual Q&A, LLMs, AWS. Jul 2020 to Nov 2021: Volunteer, Latitude (AI Dungeon), US, remote. Model-compression experiments, while in high school." width="100%">
 </picture>
 
 <details>
@@ -59,7 +59,7 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 ### Mandatory military service, Republic of Korea Army
 *Aug 2025 – Feb 2027*
 
-- Built internal automation tools for an artillery brigade, used by 30+ personnel.
+- Built internal automation tools that were deployed across an artillery brigade.
 - Built Vollie.
 - Won an Army Ideathon award (2026); completed the KAIST SW Education Center AI-SW course for military personnel (2026).
 

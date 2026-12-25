@@ -59,7 +59,7 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 ### Mandatory military service, Republic of Korea Army
 *Aug 2025 – Feb 2027*
 
-- Built internal automation tools that were deployed across an artillery brigade.
+- On my own initiative, built internal automation tools that were deployed across an artillery brigade.
 - Built Vollie.
 - Won an Army Ideathon award (2026); completed the KAIST SW Education Center AI-SW course for military personnel (2026).
 

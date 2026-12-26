@@ -20,7 +20,7 @@
 
 <p align="center">
 <a href="https://play.google.com/store/apps/details?id=com.insaneutils.vollie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vollie-dark.svg"><img src="assets/vollie-light.svg" alt="Vollie: llama.cpp kernel patches and an Android app" width="410"></picture></a>
-<a href="https://github.com/hoeio/RAGME"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ragme-dark.svg"><img src="assets/ragme-light.svg" alt="RAGME: offline document assistant for macOS" width="410"></picture></a>
+<a href="https://github.com/hoeio/RAGME"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ragme-101-dark.svg"><img src="assets/ragme-101-light.svg" alt="RAGME: offline document assistant for macOS" width="410"></picture></a>
 <a href="https://github.com/hoeio/test-ondevice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/compress-dark.svg"><img src="assets/compress-light.svg" alt="Compression experiment on EXAONE 3.5 2.4B" width="410"></picture></a>
 <a href="https://github.com/hoeio/ChatFLY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chatfly-dark.svg"><img src="assets/chatfly-light.svg" alt="ChatFLY: a chatbot built from a simulated fruit-fly brain" width="410"></picture></a>
 </p>
@@ -110,9 +110,11 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 - The app offers both finished runtimes (campaign 1 and 2), so anyone can try them on their own phone and send back a report.
 
 ### RAGME
-[Code](https://github.com/hoeio/RAGME)
+[Code](https://github.com/hoeio/RAGME) · [Film of the app](https://github.com/hoeio/RAGME/blob/main/docs/demo/ragme-1.0.1.gif) · [What changed in each version](https://github.com/hoeio/RAGME#versions)
 
-- Offline document assistant for macOS: cited answers, Word documents and file tasks. Nothing leaves the Mac. [Tested on a made-up corpus, judged by AI](https://github.com/hoeio/RAGME/blob/main/eval/RESULTS.md).
+- Offline document assistant for macOS: cited answers, Word documents and file tasks. Nothing leaves the Mac. Installs with one line.
+- **Version 1.0.1 (26 Dec 2026):** shows the exact quote behind every citation, revises documents in place, reads scanned PDFs and old Office files, and takes a company Word template. In paired runs, median time per request fell 21% for questions, 18% for documents and 25% for tasks, against the version just before the speed work.
+- **Quality, measured on version 1.0.0:** [tested on a made-up corpus, judged by AI](https://github.com/hoeio/RAGME/blob/main/eval/RESULTS.md).
 
 ### Compression
 [Full report](https://github.com/hoeio/test-ondevice)

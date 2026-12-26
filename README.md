@@ -41,15 +41,15 @@ On my own projects I set the goals, run the tests and make the decisions. AI age
 <details>
 <summary><b>About and how I work with AI</b></summary>
 
-**I make LLMs better on devices, and I check my own claims.** Open to remote roles in on-device / edge LLM inference, model compression and mobile AI. Based in Seoul, remote and UTC-aligned, available from February 2027.
+Before a run I fix the rules for passing. After it, I decide what counts.
 
-I patch llama.cpp for ARM phones. AI agents write much of the code; I set the rules, run every phone test and decide what counts. [The rules and logs](https://github.com/hoeio/vollie/blob/main/RULES.md) show where I stopped them, and where my own number did not hold.
+- **Agents stop and ask.** They lay out the options and I choose before the run ([ChatFLY](https://github.com/hoeio/ChatFLY)).
+- **I catch rule-bending.** Agents drift toward making an experiment pass. I declined a quality budget widened after the result, and withdrew a run planned on a cleaned phone and a speedup measured against a bad control.
+- **Failures stay on the record,** including a later re-test where my headline number did not hold ([rules and logs](https://github.com/hoeio/vollie/blob/main/RULES.md)).
+- **Fast, with checks.** ChatFLY went through eight gated phases in four days.
+- **With people too.** I launched an AI product with three frontend and backend engineers.
 
-- **They stop and ask.** In [ChatFLY](https://github.com/hoeio/ChatFLY), more than ten decision records show the agent laying out options and me choosing, before the run.
-- **They cannot bend the rules.** Agents drift toward making an experiment pass: a run planned on a cleaned phone (withdrawn, R11), a quality budget widened after the result (declined), a speedup from a bad control (withdrawn, R25).
-- **Failures stay on the record.** Failed gates, withdrawn claims, and a same-day control showing my headline number did not hold on a later day (R57).
-- **Outside my field.** In [a pure-math project on the Hodge conjecture](https://github.com/hoeio/FERMAT-HODGE-CLASSES-AS-WEIL-CLASSES-OF-CYCLIC-COVERS), a field I have no training in, I directed Claude to computer-checked results on the abelian varieties behind Fermat Hodge classes, written up in two manuscripts accepted on rStation ([201](https://rstation.ai/problems/hodge_conjecture/papers/201), [206](https://rstation.ai/problems/hodge_conjecture/papers/206)). Acceptance there is by AI reviewers, not peer review, and no human mathematician has checked the work. It did not reach its target case, which someone else proved first; [the status file](https://github.com/hoeio/FERMAT-HODGE-CLASSES-AS-WEIL-CLASSES-OF-CYCLIC-COVERS/blob/main/STATUS.md) lists the prior work it missed and the errors it made.
-- **Fast, with checks.** Vollie's second campaign went from R50 (Nov 13) to a scored R70 (Nov 21); ChatFLY went through eight gated phases in four days.
+Based in Seoul, working remotely on UTC-aligned hours.
 
 </details>
 

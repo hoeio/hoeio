@@ -133,10 +133,8 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
 
 ### Other builds
 
-- **[Run My Town](https://github.com/hoeio/run-my-town):** a pixel-art village that runs itself: residents work, vote, gossip and go to court. Flutter and Flame, on Android, iOS and the web.
 - **[Nebulon](https://github.com/hoeio/nebulon):** a local world-building tool where map, timeline and wiki follow one year slider. Optional Gemini co-writing.
 - **[Clawd Companion](https://github.com/hoeio/clawd-code):** a 3D Clawd that sits next to Claude Code, watches the session and talks about it out loud. Unofficial fan project.
-- **[Boy to Ballon](https://play.google.com/store/apps/details?id=com.insaneutils.boytoballon):** a soccer career simulation with fictional clubs and leagues, on Google Play as InsaneUtils.
 
 ### Open source
 
@@ -179,7 +177,7 @@ I patch llama.cpp for ARM phones. AI agents write much of the code; I set the ru
   - 1:1 Mentoring Program (2023–) · KHU Ambassador for CES (2023–2024)
 - **Korea Digital Media High School**, Hacking Defense (2020–2022)
   - Student mentor, machine learning course (2021–2022) · leader of a beginner ML study group (2022)
-  - Mentor for AI development club "Fregic" (2021–2022) · AI advisor for game development club "Cracker" (2021)
+  - Mentor for AI development club "Fregic" (2021–2022)
 - **Other:** Rendezvous AI research club, member and free-club leader (2020–2021) · KISTI Cyber Guardians (2021) · Youth National Finance Master, National Management Strategy Institute (2023–2024)
 
 </details>

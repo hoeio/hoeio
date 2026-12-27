@@ -14,6 +14,7 @@
 <a href="https://www.linkedin.com/in/bwbai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" width="130"></picture></a>
 <a href="https://play.google.com/store/apps/details?id=com.insaneutils.vollie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-try-dark.svg"><img src="assets/btn-try-light.svg" alt="Try Vollie" width="140"></picture></a>
 <a href="https://github.com/hoeio/hoeio/raw/main/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg"><img src="assets/btn-resume-light.svg" alt="Download résumé" width="190"></picture></a>
+<a href="https://github.com/hoeio/hoeio/raw/main/cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cv-dark.svg"><img src="assets/btn-cv-light.svg" alt="Download CV" width="150"></picture></a>
 </p>
 
 <h3 align="center">Projects</h3>
@@ -139,7 +140,7 @@ Based in Seoul, working remotely on UTC-aligned hours.
 
 ### Open source
 
-- [llama.cpp #31378](https://github.com/ggml-org/llama.cpp/pull/31378) (**open, not merged**, waiting for maintainer review): a Metal kernel for `GET_ROWS_BACK` with F16 gradients, matching CPU results exactly. Passes `test-backend-ops` on an M4 Pro; 5.28 vs 30.0 ms on the CPU at 32,768 tokens, about even at 512 and below.
+- [llama.cpp #31378](https://github.com/ggml-org/llama.cpp/pull/31378) (**open, not merged**, waiting for maintainer review): a Metal kernel for `GET_ROWS_BACK` with F16 gradients, matching CPU results exactly. Passes `test-backend-ops` on an M4 Pro; 5.28 vs 30.0 ms on the CPU at 32,768 rows, about even at 512 and below.
 
 </details>
 

@@ -20,7 +20,7 @@
 
 <p align="center">
 <a href="https://play.google.com/store/apps/details?id=com.insaneutils.vollie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vollie-dark.svg"><img src="assets/vollie-light.svg" alt="Vollie: llama.cpp kernel patches and an Android app" width="410"></picture></a>
-<a href="https://github.com/hoeio/RAGME"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ragme-101-dark.svg"><img src="assets/ragme-101-light.svg" alt="RAGME: offline document assistant for macOS" width="410"></picture></a>
+<a href="https://github.com/hoeio/RAGME"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ragme-102-dark.svg"><img src="assets/ragme-102-light.svg" alt="RAGME: offline document assistant for macOS" width="410"></picture></a>
 <a href="https://github.com/hoeio/test-ondevice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/compress-dark.svg"><img src="assets/compress-light.svg" alt="Compression experiment on EXAONE 3.5 2.4B" width="410"></picture></a>
 <a href="https://github.com/hoeio/ChatFLY"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chatfly-dark.svg"><img src="assets/chatfly-light.svg" alt="ChatFLY: a chatbot built from a simulated fruit-fly brain" width="410"></picture></a>
 </p>
@@ -110,10 +110,11 @@ Based in Seoul, working remotely on UTC-aligned hours.
 - The app offers both finished runtimes (campaign 1 and 2), so anyone can try them on their own phone and send back a report.
 
 ### RAGME
-[Code](https://github.com/hoeio/RAGME) · [Film of the app](https://github.com/hoeio/RAGME/blob/main/docs/demo/ragme-1.0.1.gif) · [What changed in each version](https://github.com/hoeio/RAGME#versions)
+[Code](https://github.com/hoeio/RAGME) · [Film of the app](https://github.com/hoeio/RAGME/blob/main/docs/demo/ragme-1.0.2.gif) · [What changed in each version](https://github.com/hoeio/RAGME#versions)
 
 - Offline document assistant for macOS: cited answers, Word documents and file tasks. Nothing leaves the Mac. Installs with one line.
-- **Version 1.0.1 (26 Dec 2026):** shows the exact quote behind every citation, revises documents in place, reads scanned PDFs and old Office files, and takes a company Word template. In paired runs, median time per request fell 21% for questions, 18% for documents and 25% for tasks, against the version just before the speed work.
+- Shows the exact quote behind every citation, revises documents in place, reads scanned PDFs and old Office files, and takes a company Word template.
+- **Version 1.0.2 (27 Dec 2026):** the app, the engines and each document being read run in separate sandboxes, and updates are signed. Long documents are read as a whole when a total or a complete list needs it. In a first reading on an M4 Pro, 200 notes took 8.4 s instead of 15.0.
 - **Quality, measured on version 1.0.0:** [tested on a made-up corpus, judged by AI](https://github.com/hoeio/RAGME/blob/main/eval/RESULTS.md).
 
 ### Compression

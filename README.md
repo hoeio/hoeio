@@ -1,8 +1,8 @@
 <picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
-<source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg">
-<source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-<img src="assets/hero-light.svg" alt="Woobeen Back. I make LLMs better on devices: 20.5 tokens per second against 9.4 for stock llama.cpp, 2.2 times faster (Granite-4.0-H-Tiny, 2021 phone, warm-phone median, stock measured on a different day; a later day gave 11.5)." width="100%">
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-r91-phone-dark.svg">
+<source media="(max-width: 600px)" srcset="assets/hero-r91-phone-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/hero-r91-dark.svg">
+<img src="assets/hero-r91-light.svg" alt="Woobeen Back. I make LLMs better on devices: 22.9 tokens per second against 17.2 for stock llama.cpp, 1.33 times as fast (Granite-4.0-H-Tiny, 2021 phone, same session, interleaved, median of 12 runs each)." width="100%">
 </picture>
 
 <p align="center">
@@ -102,7 +102,7 @@ Based in Seoul, working remotely on UTC-aligned hours.
 ### Vollie
 [Code and logs](https://github.com/hoeio/vollie) · [Google Play](https://play.google.com/store/apps/details?id=com.insaneutils.vollie)
 
-- **Campaign 1:** 20.51 vs 9.4 tokens/s for stock llama.cpp on Granite-4.0-H-Tiny (median of 10 runs, +1.91% perplexity inside a +2% budget set beforehand). Stock was measured on Nov 4 and Vollie on Nov 8; on Nov 14 the same app and test printed 11.46 because the phone's page cache was smaller. The bit-identical runtime alone gives 12.0. [Check it without a phone](https://github.com/hoeio/vollie/blob/main/tools/reproduce.sh).
+- **Campaign 1:** 22.89 vs 17.21 tokens/s for stock llama.cpp on Granite-4.0-H-Tiny, 1.33 times as fast: same session, interleaved, median of 12 runs each, +1.91% perplexity inside a +2% budget set beforehand ([result](https://github.com/hoeio/vollie/blob/main/campaigns/03-dense15-5pct/reports/R91-result.md)). One phone, one session. An earlier "2.2 times" compared runs from different days and did not hold. [Check the quality claims without a phone](https://github.com/hoeio/vollie/blob/main/tools/reproduce.sh).
 - **Where the speed comes from:** a router-weight expert-skip rule, a two-stage output head, a sampler fast path and a fused expert kernel. The model's state is saved after each reply, so a follow-up does not re-read the whole chat.
 - **Campaign 2 (closed Nov 21):** goal 25 tokens/s on stock weights within a +5% perplexity budget. Met on OLMoE-1B-7B: 27.21 vs 23.68 for stock (separate sessions, same day; 1 of 10 runs below 25; +3.2% perplexity on a laptop). Not met on Granite (23.21). Power saving was off, on one phone, and the run began warm, a deviation the report states.
 - **Campaign 3 (open):** goal 12 tokens/s on each of Yi-1.5-6B, Llama-2-7B and DeepSeek-LLM-7B; not met. Best so far 7.55 / 6.44 / 6.53 (R86, Dec 24), against 6.24 / 4.67 / 4.75 for stock on Dec 3. Skipping weight columns did not pay off on the phone; the current step splits the work between CPU and GPU. [Status](https://github.com/hoeio/vollie/blob/main/campaigns/03-dense15-5pct/STATUS.md).

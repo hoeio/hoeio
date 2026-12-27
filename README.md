@@ -1,8 +1,8 @@
 <picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-r91-phone-dark.svg">
-<source media="(max-width: 600px)" srcset="assets/hero-r91-phone-light.svg">
-<source media="(prefers-color-scheme: dark)" srcset="assets/hero-r91-dark.svg">
-<img src="assets/hero-r91-light.svg" alt="Woobeen Back. I make LLMs better on devices: 22.9 tokens per second against 17.2 for stock llama.cpp, 1.33 times as fast (Granite-4.0-H-Tiny, 2021 phone, same session, interleaved, median of 12 runs each)." width="100%">
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-text-phone-dark.svg">
+<source media="(max-width: 600px)" srcset="assets/hero-text-phone-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/hero-text-dark.svg">
+<img src="assets/hero-text-light.svg" alt="Woobeen Back. I make LLMs better on devices. The same 32-token answer types out at each runtime's measured speed: Vollie 22.9 tokens per second (1.40 s), stock llama.cpp 17.2 (1.86 s), so Vollie is 1.33 times as fast. Granite-4.0-H-Tiny, 2021 phone, same session, median of 12 runs each." width="100%">
 </picture>
 
 <p align="center">
